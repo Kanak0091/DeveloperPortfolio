@@ -32,14 +32,11 @@ Beginner Developer Ecosystem Portfolio created by **Kanak Sachin Chaudhary** (Ro
 
 ## Verification Screenshots
 
-### Automated Folder Backup (`backup.sh`)
-![Backup Script Demo](./Screenshots/backup_demo.png)
-
 ### GitHub Profile (`Kanak0091`)
-![GitHub Profile](./Screenshots/github_profile.png)
+![GitHub Profile](./Screenshots/Screenshot%202026-11-13%20183635.png)
 
-### LinkedIn Profile
-![LinkedIn Profile](./Screenshots/linkedin_profile.png)
+### LinkedIn & Backup Verification
+![LinkedIn & Backup Verification](./Screenshots/Screenshot%202026-11-21%20234616.png)
 
 ---
 
