@@ -1,54 +1,48 @@
 <div align="center">
-
-![DeveloperPortfolio Header](header_banner.svg)
-
-<br/>
-
-[![University](https://img.shields.io/badge/K.R._Mangalam_University-Batch_2026--2029-38BDF8?style=for-the-badge&labelColor=1E293B)](https://github.com/Kanak0091/DeveloperPortfolio)
-[![Live Site](https://img.shields.io/badge/Live_Portfolio-GitHub_Pages-F2B45A?style=for-the-badge&labelColor=1E293B&logo=githubpages&logoColor=white)](https://kanak0091.github.io/DeveloperPortfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kanak_Chaudhary-2DD4BF?style=for-the-badge&labelColor=1E293B&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanak-chaudhary-bbba52430)
-
+  <img src="./header_banner.svg" alt="DeveloperPortfolio Header Banner" width="100%" />
 </div>
 
----
+# DeveloperPortfolio
 
-## Repository Architecture
+Beginner Developer Ecosystem Portfolio created by **Kanak Sachin Chaudhary** (Roll No: `2601060001`), **BCA (AI & Data Science)** at **K.R. Mangalam University, Gurugram**.
 
-| Directory / File | Course Outcome | Deliverables & Description |
-| :--- | :---: | :--- |
-| **`Linux/`** | **CO1** | `system_profile.md` (hardware specs table & manual binary conversions) and `commands_output.txt` (`ls`, `ps`, `df`, `free` logs). |
-| **`ShellScripts/`** | **CO2** | `sysinfo.sh` (automated hardware & top-CPU reporter) and `backup.sh` (timestamped `.tar.gz` archive & logging utility). |
-| **`API/`** | **CO3** | `github_profile.json`, `sample_posts.json`, and `api_summary.md` (REST concepts, HTTP status codes, and `jq` filter analysis). |
-| **`Portfolio/`** | **CO4** | `resume.pdf` (one-page technical resume) and `learning_roadmap.md` (multi-semester CS specialization roadmap). |
-| **`Screenshots/`** | **All** | Live terminal and profile verification captures (`backup_demo.png`, `github_profile.png`, `linkedin_profile.png`). |
-| **`index.html`** | **CO4** | Responsive static portfolio webpage deployed via GitHub Pages. |
+- **Live Portfolio Website:** [https://kanak0091.github.io/DeveloperPortfolio](https://kanak0091.github.io/DeveloperPortfolio)
+- **GitHub Profile:** [https://github.com/Kanak0091](https://github.com/Kanak0091)
+- **LinkedIn Profile:** [https://www.linkedin.com/in/kanak-chaudhary-bbba52430](https://www.linkedin.com/in/kanak-chaudhary-bbba52430)
+- **Lab 3 Git & API Repository:** [https://github.com/Kanak0091/cse103-lab-LAB3](https://github.com/Kanak0091/cse103-lab-LAB3)
 
 ---
 
-## Tech Stack & Tools
+## Repository Structure
 
-![Linux](https://img.shields.io/badge/Linux-38BDF8?style=flat-square&labelColor=1E293B&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash_Scripting-2DD4BF?style=flat-square&labelColor=1E293B&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-38BDF8?style=flat-square&labelColor=1E293B&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-2DD4BF?style=flat-square&labelColor=1E293B&logo=github&logoColor=white)
-![JSON & jq](https://img.shields.io/badge/REST_API_%26_jq-38BDF8?style=flat-square&labelColor=1E293B&logo=json&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-2DD4BF?style=flat-square&labelColor=1E293B&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-38BDF8?style=flat-square&labelColor=1E293B&logo=css3&logoColor=white)
+| Directory / File | Capstone Section | Description |
+| :--- | :--- | :--- |
+| [`Linux/`](./Linux/) | **Q1 (CO1)** | Workstation hardware profile, binary number conversions, and Linux command logs. |
+| [`ShellScripts/`](./ShellScripts/) | **Q2 (CO2)** | Executable Bash scripts (`sysinfo.sh` and `backup.sh`) with generated output. |
+| [`API/`](./API/) | **Q3 (CO3)** | Fetched JSON responses from GitHub & JSONPlaceholder APIs, plus `jq` analysis. |
+| [`Portfolio/`](./Portfolio/) | **Q4 (CO4)** | One-page technical resume (`resume.pdf`) and semester-wise AI/DS learning roadmap. |
+| [`Screenshots/`](./Screenshots/) | **Evidence** | Verification screenshots for `backup.sh`, GitHub profile, and LinkedIn profile. |
+| [`index.html`](./index.html) | **Q4 (CO4)** | Personal portfolio webpage hosted via GitHub Pages. |
+| [`2601060001_CS_Fundamentals_Lab_1.pdf`](./2601060001_CS_Fundamentals_Lab_1.pdf) | **Lab 1 Record** | Hardware/OS diagnostics, directory & storage analysis, algorithms/flowcharts, and compilation vs. interpretation. |
+| [`2601060001_CS_Fundamentals_Lab_2.pdf`](./2601060001_CS_Fundamentals_Lab_2.pdf) | **Lab 2 Record** | Linux file systems, text processing (`grep`, `awk`, `sed`), process control, and Bash scripting. |
+| [`2601060001_CS_Fundamentals_Lab_3.pdf`](./2601060001_CS_Fundamentals_Lab_3.pdf) | **Lab 3 Record** | Git workflows, merge conflict resolution, Markdown documentation, and REST APIs ([`cse103-lab-LAB3`](https://github.com/Kanak0091/cse103-lab-LAB3)). |
+| [`2601060001_CS_Fundamentals_Lab_4.pdf`](./2601060001_CS_Fundamentals_Lab_4.pdf) | **Lab 4 Record** | Developer branding, ATS resume, coding platforms, 6-semester roadmap, and GitHub Pages site. |
 
 ---
 
-## Verification Evidence & Live Links
+## Verification Screenshots
 
-| Artifact | Status | Preview / Direct Link |
-| :--- | :---: | :--- |
-| **Backup Script Execution (`ShellScripts/backup.sh`)** | ![Verified](https://img.shields.io/badge/Verified-Success-2DD4BF?style=flat-square&labelColor=1E293B&logo=gnubash&logoColor=white) | [`Screenshots/backup_demo.png`](Screenshots/backup_demo.png) |
-| **GitHub Developer Profile (`@Kanak0091`)** | ![Verified](https://img.shields.io/badge/GitHub-Profile_Active-2DD4BF?style=flat-square&labelColor=1E293B&logo=github&logoColor=white) | [`Screenshots/github_profile.png`](Screenshots/github_profile.png) • [Open Profile](https://github.com/Kanak0091) |
-| **LinkedIn Professional Profile** | ![Verified](https://img.shields.io/badge/LinkedIn-Profile_Active-2DD4BF?style=flat-square&labelColor=1E293B&logo=linkedin&logoColor=white) | [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png) • [Open Profile](https://www.linkedin.com/in/kanak-chaudhary-bbba52430) |
+### Automated Folder Backup (`backup.sh`)
+![Backup Script Demo](./Screenshots/backup_demo.png)
 
-<br/>
+### GitHub Profile (`Kanak0091`)
+![GitHub Profile](./Screenshots/github_profile.png)
+
+### LinkedIn Profile
+![LinkedIn Profile](./Screenshots/linkedin_profile.png)
+
+---
 
 <div align="center">
-
-![DeveloperPortfolio Footer](footer_banner.svg)
-
+  <img src="./footer_banner.svg" alt="DeveloperPortfolio Footer Banner" width="100%" />
 </div>
