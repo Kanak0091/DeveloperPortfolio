@@ -33,10 +33,10 @@ Beginner Developer Ecosystem Portfolio created by **Kanak Sachin Chaudhary** (Ro
 ## Verification Screenshots
 
 ### GitHub Profile (`Kanak0091`)
-![GitHub Profile](./Screenshots/Screenshot%202026-11-13%20183635.png)
+![GitHub Profile](./Screenshots/Screenshot%202026-11-21%20234616.png)
 
-### LinkedIn & Backup Verification
-![LinkedIn & Backup Verification](./Screenshots/Screenshot%202026-11-21%20234616.png)
+### LinkedIn Profile
+![LinkedIn Profile](./Screenshots/Screenshot%202026-11-13%20183635.png)
 
 ---
 
